@@ -38,9 +38,9 @@ def get_target_date() -> date:
     Data sprawdzana przez skrypt.
 
     W GitHub Actions można ustawić:
-    TARGET_DATE=2026-12-03
+    TARGET_DATE=2026-12-09
     """
-    raw_date = os.getenv("TARGET_DATE", "2026-12-03").strip()
+    raw_date = os.getenv("TARGET_DATE", "2026-12-09").strip()
 
     try:
         return date.fromisoformat(raw_date)
