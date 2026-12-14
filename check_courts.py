@@ -17,7 +17,7 @@ BASE_URL = "https://ganadorsport.pl/rezerwacja-online/"
 # Wartość to liczba minut od północy używana przez Ganador w data-start.
 TARGET_TIMES = {
     "20:00": 20 * 60,  # 1200
-    "21:00": 21 * 60,  # 1260
+    "19:00": 19 * 60,  # 1260
 }
 
 COURTS = [
@@ -38,9 +38,9 @@ def get_target_date() -> date:
     Data sprawdzana przez skrypt.
 
     W GitHub Actions można ustawić:
-    TARGET_DATE=2026-12-09
+    TARGET_DATE=2026-12-16
     """
-    raw_date = os.getenv("TARGET_DATE", "2026-12-09").strip()
+    raw_date = os.getenv("TARGET_DATE", "2026-12-16").strip()
 
     try:
         return date.fromisoformat(raw_date)
